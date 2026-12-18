@@ -1,0 +1,239 @@
+{
+  "municipality": "Catarman, Northern Samar, Philippines",
+  "study_area": "Catarman town-centre / parade-route corridor",
+  "model_type": "simplified undirected, unweighted graph",
+  "map_reference_date": "December 2026",
+  "locations": [
+    "Catarman Freedom Park",
+    "Catarman Central Fire Station (BFP)",
+    "Northern Samar Provincial Police Office",
+    "Northern Samar Provincial Hospital",
+    "Catarman Jail",
+    "Catarman Municipal Hall",
+    "Catarman Cathedral (Our Lady of the Annunciation)",
+    "Sacred Heart Plaza",
+    "DepEd Northern Samar Division Office",
+    "Catarman Special Education Center (SPED Center)",
+    "Catarman I Central School (C1CS)",
+    "C1CS Field",
+    "Mayor's Residence",
+    "Sangguniang Bayan (SB) Office",
+    "Magsaysay Street × Catarman–Laoang Road Junction",
+    "E. Magsaysay Street × Catarman–Laoang Road Junction",
+    "E. Magsaysay Street × Jacinto Street Junction",
+    "Magsaysay Street × Jacinto Street Junction"
+  ],
+  "connections": [
+    [
+      "Magsaysay Street × Catarman–Laoang Road Junction",
+      "E. Magsaysay Street × Catarman–Laoang Road Junction"
+    ],
+    [
+      "E. Magsaysay Street × Catarman–Laoang Road Junction",
+      "E. Magsaysay Street × Jacinto Street Junction"
+    ],
+    [
+      "E. Magsaysay Street × Jacinto Street Junction",
+      "Magsaysay Street × Jacinto Street Junction"
+    ],
+    [
+      "Magsaysay Street × Jacinto Street Junction",
+      "Magsaysay Street × Catarman–Laoang Road Junction"
+    ],
+    [
+      "Catarman Freedom Park",
+      "Magsaysay Street × Catarman–Laoang Road Junction"
+    ],
+    [
+      "Catarman Central Fire Station (BFP)",
+      "Catarman Freedom Park"
+    ],
+    [
+      "Northern Samar Provincial Police Office",
+      "Catarman Freedom Park"
+    ],
+    [
+      "Northern Samar Provincial Hospital",
+      "Catarman Freedom Park"
+    ],
+    [
+      "Catarman Jail",
+      "Northern Samar Provincial Hospital"
+    ],
+    [
+      "Catarman Municipal Hall",
+      "Catarman Freedom Park"
+    ],
+    [
+      "Catarman Cathedral (Our Lady of the Annunciation)",
+      "Sacred Heart Plaza"
+    ],
+    [
+      "Sacred Heart Plaza",
+      "DepEd Northern Samar Division Office"
+    ],
+    [
+      "DepEd Northern Samar Division Office",
+      "Catarman Special Education Center (SPED Center)"
+    ],
+    [
+      "Catarman Special Education Center (SPED Center)",
+      "Catarman I Central School (C1CS)"
+    ],
+    [
+      "Catarman I Central School (C1CS)",
+      "C1CS Field"
+    ],
+    [
+      "C1CS Field",
+      "E. Magsaysay Street × Catarman–Laoang Road Junction"
+    ],
+    [
+      "Catarman Cathedral (Our Lady of the Annunciation)",
+      "Magsaysay Street × Catarman–Laoang Road Junction"
+    ],
+    [
+      "Mayor's Residence",
+      "Sangguniang Bayan (SB) Office"
+    ],
+    [
+      "Sangguniang Bayan (SB) Office",
+      "Catarman Municipal Hall"
+    ],
+    [
+      "Catarman Municipal Hall",
+      "E. Magsaysay Street × Jacinto Street Junction"
+    ]
+  ],
+  "connection_evidence": [
+    {
+      "from": "Magsaysay Street × Catarman–Laoang Road Junction",
+      "to": "E. Magsaysay Street × Catarman–Laoang Road Junction",
+      "road": "Catarman–Laoang Road",
+      "basis": "official parade-route map"
+    },
+    {
+      "from": "E. Magsaysay Street × Catarman–Laoang Road Junction",
+      "to": "E. Magsaysay Street × Jacinto Street Junction",
+      "road": "E. Magsaysay Street",
+      "basis": "official parade-route map"
+    },
+    {
+      "from": "E. Magsaysay Street × Jacinto Street Junction",
+      "to": "Magsaysay Street × Jacinto Street Junction",
+      "road": "Jacinto Street",
+      "basis": "official parade-route map"
+    },
+    {
+      "from": "Magsaysay Street × Jacinto Street Junction",
+      "to": "Magsaysay Street × Catarman–Laoang Road Junction",
+      "road": "Magsaysay Street",
+      "basis": "official parade-route map"
+    },
+    {
+      "from": "Catarman Freedom Park",
+      "to": "Magsaysay Street × Catarman–Laoang Road Junction",
+      "road": "northwestern parade-route access",
+      "basis": "official parade-route map; approximate landmark access"
+    },
+    {
+      "from": "Catarman Central Fire Station (BFP)",
+      "to": "Catarman Freedom Park",
+      "road": "local street access",
+      "basis": "official parade-route map labels BFP beside Freedom Park"
+    },
+    {
+      "from": "Northern Samar Provincial Police Office",
+      "to": "Catarman Freedom Park",
+      "road": "local street access",
+      "basis": "town-centre map shows provincial police office immediately north of park"
+    },
+    {
+      "from": "Northern Samar Provincial Hospital",
+      "to": "Catarman Freedom Park",
+      "road": "local street access",
+      "basis": "town-centre map shows provincial hospital immediately north of park"
+    },
+    {
+      "from": "Catarman Jail",
+      "to": "Northern Samar Provincial Hospital",
+      "road": "local street access",
+      "basis": "town-centre map places Catarman Jail beside the hospital area"
+    },
+    {
+      "from": "Catarman Municipal Hall",
+      "to": "Catarman Freedom Park",
+      "road": "town-centre access",
+      "basis": "town-centre map places municipal hall/plaza southeast of park"
+    },
+    {
+      "from": "Catarman Cathedral (Our Lady of the Annunciation)",
+      "to": "Sacred Heart Plaza",
+      "road": "local street access",
+      "basis": "official parade-route map shows Sacred Heart Plaza beside the cathedral"
+    },
+    {
+      "from": "Sacred Heart Plaza",
+      "to": "DepEd Northern Samar Division Office",
+      "road": "local street access",
+      "basis": "official parade-route map; approximate map adjacency"
+    },
+    {
+      "from": "DepEd Northern Samar Division Office",
+      "to": "Catarman Special Education Center (SPED Center)",
+      "road": "Apolinario Mabini Street area",
+      "basis": "OSM-derived street directory lists DepEd and SPED Center on Apolinario Mabini Street"
+    },
+    {
+      "from": "Catarman Special Education Center (SPED Center)",
+      "to": "Catarman I Central School (C1CS)",
+      "road": "Apolinario Mabini Street area",
+      "basis": "OSM-derived street directory lists SPED Center and C1CS on Apolinario Mabini Street"
+    },
+    {
+      "from": "Catarman I Central School (C1CS)",
+      "to": "C1CS Field",
+      "road": "C1CS access road",
+      "basis": "official parade-route map shows C1CS directly below C1CS Field"
+    },
+    {
+      "from": "C1CS Field",
+      "to": "E. Magsaysay Street × Catarman–Laoang Road Junction",
+      "road": "Catarman–Laoang Road access",
+      "basis": "official parade-route map places C1CS Field immediately north of the road corridor"
+    },
+    {
+      "from": "Catarman Cathedral (Our Lady of the Annunciation)",
+      "to": "Magsaysay Street × Catarman–Laoang Road Junction",
+      "road": "Sergio Osmeña Street / northwestern town-centre access",
+      "basis": "official parade-route map; inferred connector"
+    },
+    {
+      "from": "Mayor's Residence",
+      "to": "Sangguniang Bayan (SB) Office",
+      "road": "local town-centre streets",
+      "basis": "official parade-route map places both in the same central-western block area"
+    },
+    {
+      "from": "Sangguniang Bayan (SB) Office",
+      "to": "Catarman Municipal Hall",
+      "road": "town-centre access",
+      "basis": "official map and central-town map; inferred connector"
+    },
+    {
+      "from": "Catarman Municipal Hall",
+      "to": "E. Magsaysay Street × Jacinto Street Junction",
+      "road": "town-centre access",
+      "basis": "town-centre map; inferred connection to eastern side of central loop"
+    }
+  ],
+  "model_notes": [
+    "This is a simplified classroom graph of the Catarman town-centre corridor, not a live GPS navigation network.",
+    "The four street-junction nodes model the loop shown on the official DepEd Northern Samar 2026 parade-route map: Catarman–Laoang Road, E. Magsaysay Street, Jacinto Street, and Magsaysay Street.",
+    "Landmark names and street associations were cross-checked against OpenStreetMap-derived Catarman listings and map references.",
+    "Some short landmark-to-road connectors are inferred from relative positions on the map rather than verified as a specific named pedestrian path. Those edges are explicitly marked in connection_evidence.",
+    "Before final submission, the team should review these inferred connectors against a live map or local knowledge and correct any that are not passable.",
+    "Each connection is treated as two-way and has equal cost. Distances, traffic, one-way restrictions, road closures, and walking/driving access restrictions are not modeled.",
+    "BFS therefore finds the route with the fewest graph edges, not necessarily the shortest road distance or fastest travel time."
+  ]
+}
